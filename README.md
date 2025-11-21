@@ -28,10 +28,10 @@ O fluxo de trabalho do agente será o seguinte:
 ## 4- Validação e demonstração
 
 # 📖 Referências 
-📌 Documentação do Foundry
-
-📌 Documentação do Azure Functions
-
+📌 [Visão Geral do AI Foundry](https://github.com/Miyake-Diogo/AzureFrontierGirls-AI-Challenge/blob/main/Aula%201/Azure_AI_Foundry.md)
+📌 [AI Foundry - AI Agent Services](https://github.com/Miyake-Diogo/AzureFrontierGirls-AI-Challenge/blob/main/Aula%202/AI_Agent_Services.md)
+📌 [Microsoft Agent Framework](https://github.com/Miyake-Diogo/AzureFrontierGirls-AI-Challenge/blob/main/Aula%203/Agent_Framework.md)
+📌 [What is Foundry Agent Service?](https://learn.microsoft.com/en-us/azure/ai-foundry/agents/overview?view=foundry-classic)
 
 # ⭐ Give a Star!!!
 
