@@ -8,7 +8,7 @@ Build My First Copilot Challenge (Foundry Edition)
 Este projeto implementa um Agente de IA para apoiar a retenção de clientes em agências de viagem. O agente atua como um Assistente de Marketing que usa o histórico de viagens do cliente para sugerir e-mails de acompanhamento personalizados. 
 
 # :dart: Objetivo do Agente
-O agente tem como objetivo sugerir novos destinos e promoções aos clientes da agência, enviando e-mails personalizados com base na lista de clientes e em seu histórico de compras. Ele utiliza o Azure para pré-processar os dados de viagens e o Foundry para orquestrar um follow up individualizada, recomendando destinos relevantes de acordo com o perfil e o histórico de cada cliente.
+O agente tem como objetivo sugerir novos destinos e promoções aos clientes da agência, enviando e-mails personalizados com base na lista de clientes e em seu histórico de compras. Ele utiliza o Azure para pré-processar os dados de viagens e o Foundry para orquestrar uma viagem, recomendando destinos relevantes de acordo com o perfil e o histórico de cada cliente.
 
 # 🧱 Arquitetura e fluxo de Execução 
 O fluxo de trabalho do agente será o seguinte: 
@@ -21,20 +21,15 @@ O fluxo de trabalho do agente será o seguinte:
 
 3- Agente Foundry - O usuário interage com o agente, fornecendo o nome do cliente para enviar o e-mail
 
-4- Ativação funcional  - O agente reconhece a intenção do usuário e chama a ação funcional
-
-5- Ação Funcional - A função, codificada no foundry, utiliza o nome do cliente e o destino da viagem para criar o e-mail
-
-6- E-mail enviado - Promoção de viagem enviada ao cliente
-
+4- E-mail enviado - Promoção de viagem enviada ao cliente
 
 
 # ⚙️ Roteiro de Implementação e Passo a Passo
 
-## 1- Configuração do azure
+## 1- Criação do grupo de recursos
 Criação do grupo de recursos: <img width="2543" height="1054" alt="image" src="https://github.com/user-attachments/assets/4a857014-aee3-4ab1-8294-53b3537ccb5a" />
-Foi criado um grupo de recursos chamado Travel Agents usando o acrônimo da Azure, também foi escolhida a região do Canadá para criar esse recurso, conforme a figura abaixo:
-<img width="2539" height="1257" alt="image" src="https://github.com/user-attachments/assets/65d403b6-590a-4603-9255-1fc626d8ec17" />
+Foi criado um grupo de recursos chamado Travel Agents usando o acrônimo da Azure, também foi escolhida a região do East US2 para criar esse recurso, conforme a figura abaixo:
+<img width="2554" height="1267" alt="image" src="https://github.com/user-attachments/assets/d12915c0-af61-4e5e-a6f8-0aea42963e5b" />
 Foram criadas tags owner e purpose <img width="2559" height="1259" alt="image" src="https://github.com/user-attachments/assets/a61eaeea-b33e-407b-afee-033e837bd03b" />
 Foi revisado e criado o grupo de recursos
 <img width="2539" height="1255" alt="image" src="https://github.com/user-attachments/assets/527d3db8-5ca7-4456-a6e6-5ea97dd06908" />
@@ -42,13 +37,13 @@ Foi revisado e criado o grupo de recursos
 Entro dentro do grupo de recursos:
 <img width="2551" height="1255" alt="image" src="https://github.com/user-attachments/assets/a8469e20-6c6c-44fd-9c41-091a9cc91b79" />
 
-## 2- Preparação do Agente no Foundry
+## 2- Criação do Azure Foundry
 Vou criar o azure foundry: 
 <img width="2557" height="1277" alt="image" src="https://github.com/user-attachments/assets/4fb4c4db-ecdf-4804-8b92-7f677c632cc5" />
 Para criar o foundry também utilizei um acrônimo aif para criar o nome do foundry resource, e o acrônimo proj para criar o nome do projeto, conforme mostrado abaixo:
-<img width="2555" height="1250" alt="image" src="https://github.com/user-attachments/assets/128689f3-55c3-448f-a0b8-cf0c43d1ae0a" />
+<img width="2553" height="1244" alt="image" src="https://github.com/user-attachments/assets/b3704768-4ea9-4100-9ec3-fa1dad5038d8" />
 Foi criado a storage, com valores padrão: 
-<img width="2527" height="1248" alt="image" src="https://github.com/user-attachments/assets/3cecb2f1-ac47-4a8d-9ad1-fb9c3558ff15" />
+<img width="2558" height="1254" alt="image" src="https://github.com/user-attachments/assets/d294d9ed-1442-4d44-8efc-16f48bc51201" />
 Selecionado as redes:
 <img width="2556" height="1254" alt="image" src="https://github.com/user-attachments/assets/de0880d0-f933-4bca-84a6-5e5ec320bce7" />
 Selecionado o tipo de usuário:
@@ -58,18 +53,18 @@ A encriptação foi deixada a padrão:
 Foi colocado as tags:
 <img width="2546" height="1244" alt="image" src="https://github.com/user-attachments/assets/6bac2d9c-c563-4330-bb9c-627d45e6e859" />
 Revisado e criado o Foundry:
-<img width="2559" height="1261" alt="image" src="https://github.com/user-attachments/assets/f5025443-5aa5-4982-a843-a692a55fd915" />
+<img width="2548" height="1262" alt="image" src="https://github.com/user-attachments/assets/cef06d84-8e8e-4c75-ac7b-9fb02cdeacf3" />
 Começou a fazer a implementação:
-<img width="2555" height="1249" alt="image" src="https://github.com/user-attachments/assets/8c99c402-25b2-4e69-9c79-b216552cd490" />
-<img width="2550" height="1273" alt="image" src="https://github.com/user-attachments/assets/87dc0338-78d6-4745-b1ac-880641d7ade1" />
-Entro no projeto e vou para o portal da Foundry 
-<img width="2552" height="1190" alt="image" src="https://github.com/user-attachments/assets/0d3366a6-760a-4ccf-8487-345f82d172ea" />
-<img width="2556" height="1272" alt="image" src="https://github.com/user-attachments/assets/44b1d435-286d-414d-9212-c5849960a4e2" />
+<img width="2554" height="1247" alt="image" src="https://github.com/user-attachments/assets/17c13f35-4fa0-4cf1-9279-ef6f7c0b5ba2" />
+<img width="2546" height="1261" alt="image" src="https://github.com/user-attachments/assets/ecfa1757-5568-4edb-a3c3-0a94a95cce46" />
 
+Entro no projeto e vou para o portal da Foundry 
+<img width="1831" height="1153" alt="image" src="https://github.com/user-attachments/assets/70059b9e-e96c-4500-b0bb-009052221ecf" />
+<img width="2550" height="1236" alt="image" src="https://github.com/user-attachments/assets/43546d53-eac4-4481-932a-c92971fe5c1f" />
 
 ## 3- Criação de uma conta de armazenamento
-Foi criado um conta de armaenamento utilizando o grupo de recursos criado como base, para criar o nome da conta de armazenamento foi utilizado o acrônimo da Azure st, como é um armazenamento da lista de clientes, o nome ficou como stpurcharselist, também foi escolhida a região do Canadá para criar esse recurso, conforme a figura abaixo:
-<img width="2554" height="1257" alt="image" src="https://github.com/user-attachments/assets/97bd2c4e-fee9-496d-b435-1a0136bba4bd" />
+Foi criado um conta de armaenamento utilizando o grupo de recursos criado como base, para criar o nome da conta de armazenamento foi utilizado o acrônimo da Azure st, como é um armazenamento da lista de clientes, o nome ficou como stpurcharselist, conforme a figura abaixo:
+<img width="2540" height="1260" alt="image" src="https://github.com/user-attachments/assets/1de9cd10-0f6b-458d-833e-aec0d97a1e1f" />
 O avançado, rede, proteção de dados e encriptação foram utilizados os padrão já selecionados:
 <img width="2558" height="1131" alt="image" src="https://github.com/user-attachments/assets/f7ba9118-5d96-4c3a-a269-21f7acad0710" />
 <img width="2554" height="1257" alt="image" src="https://github.com/user-attachments/assets/6a795342-2a1c-4440-8831-be6455748352" />
@@ -78,16 +73,24 @@ O avançado, rede, proteção de dados e encriptação foram utilizados os padr�
 A etiqueta foi ajustada para a purpose sendo travel:
 <img width="2559" height="1259" alt="image" src="https://github.com/user-attachments/assets/42a66b7a-a878-4720-ba53-73e1d3df407b" />
 Foi revisada e criada: 
-<img width="2545" height="1262" alt="image" src="https://github.com/user-attachments/assets/fbc80e25-0c2a-407e-b796-0c07f1f9dd25" />
-<img width="2545" height="1269" alt="image" src="https://github.com/user-attachments/assets/c9192d8d-7a31-46da-bee5-f0850ff52acc" />
+<img width="2536" height="1269" alt="image" src="https://github.com/user-attachments/assets/c4370c3e-5a74-482b-a16c-d7c0f5e35947" />
+<img width="2552" height="1269" alt="image" src="https://github.com/user-attachments/assets/75643855-567c-4c13-bbe8-c2ea50a1ad42" />
 Foi criado o container para armazenar a lista de clientes da agência de viagens
 <img width="2548" height="1249" alt="image" src="https://github.com/user-attachments/assets/19be3b57-a069-48cd-881b-933c727fbc69" />
 Foi adicionada a lista de clientes dentro do container purcharselist
 <img width="2558" height="1265" alt="image" src="https://github.com/user-attachments/assets/bc7d8a18-3634-4690-a5ff-22339703a741" />
 
-## 4- Criação do Agente no Foundry 
+## Implementação do agente no foundry
 
-## 4- Validação e demonstração
+Foi implementado o gpt4.1 
+<img width="2553" height="1179" alt="image" src="https://github.com/user-attachments/assets/00b4f1e8-a3c6-407f-9bba-988ca6336a99" />
+<img width="2549" height="1232" alt="image" src="https://github.com/user-attachments/assets/36e9f1eb-9f7b-4c78-8ed2-64045393783f" />
+
+
+## 4- Validação e demonstração (Playground)
+Cumpridas essas etapas testamos a implementação do chat no Playground do Foundry
+<img width="2548" height="1226" alt="image" src="https://github.com/user-attachments/assets/0ec1e804-c23f-4ce5-8a1f-7d20d42eed87" />
+
 
 # 📖 Referências 
 📌 [Visão Geral do AI Foundry](https://github.com/Miyake-Diogo/AzureFrontierGirls-AI-Challenge/blob/main/Aula%201/Azure_AI_Foundry.md)
