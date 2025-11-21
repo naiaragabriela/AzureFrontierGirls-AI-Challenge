@@ -33,7 +33,7 @@ O fluxo de trabalho do agente será o seguinte:
 
 ## 1- Configuração do azure
 Criação do grupo de recursos: <img width="2543" height="1054" alt="image" src="https://github.com/user-attachments/assets/4a857014-aee3-4ab1-8294-53b3537ccb5a" />
-Foi criado um grupo de recursos chamado Travel Agents usando o acrônimo da Azure, também foi escolhida a reigão do Canadá para criar esse recurso, conforme a figura abaixo:
+Foi criado um grupo de recursos chamado Travel Agents usando o acrônimo da Azure, também foi escolhida a região do Canadá para criar esse recurso, conforme a figura abaixo:
 <img width="2539" height="1257" alt="image" src="https://github.com/user-attachments/assets/65d403b6-590a-4603-9255-1fc626d8ec17" />
 Foram criadas tags owner e purpose <img width="2559" height="1259" alt="image" src="https://github.com/user-attachments/assets/a61eaeea-b33e-407b-afee-033e837bd03b" />
 Foi revisado e criado o grupo de recursos
@@ -67,7 +67,25 @@ Entro no projeto e vou para o portal da Foundry
 <img width="2556" height="1272" alt="image" src="https://github.com/user-attachments/assets/44b1d435-286d-414d-9212-c5849960a4e2" />
 
 
-## 3- Criação do Agente no Foundry 
+## 3- Criação de uma conta de armazenamento
+Foi criado um conta de armaenamento utilizando o grupo de recursos criado como base, para criar o nome da conta de armazenamento foi utilizado o acrônimo da Azure st, como é um armazenamento da lista de clientes, o nome ficou como stpurcharselist, também foi escolhida a região do Canadá para criar esse recurso, conforme a figura abaixo:
+<img width="2554" height="1257" alt="image" src="https://github.com/user-attachments/assets/97bd2c4e-fee9-496d-b435-1a0136bba4bd" />
+O avançado, rede, proteção de dados e encriptação foram utilizados os padrão já selecionados:
+<img width="2558" height="1131" alt="image" src="https://github.com/user-attachments/assets/f7ba9118-5d96-4c3a-a269-21f7acad0710" />
+<img width="2554" height="1257" alt="image" src="https://github.com/user-attachments/assets/6a795342-2a1c-4440-8831-be6455748352" />
+<img width="2558" height="1252" alt="image" src="https://github.com/user-attachments/assets/25660132-6713-4563-a796-e857dc92b5c7" />
+<img width="2511" height="1264" alt="image" src="https://github.com/user-attachments/assets/2be2b22d-6882-4911-bc84-e2a23ee8b6ec" />
+A etiqueta foi ajustada para a purpose sendo travel:
+<img width="2559" height="1259" alt="image" src="https://github.com/user-attachments/assets/42a66b7a-a878-4720-ba53-73e1d3df407b" />
+Foi revisada e criada: 
+<img width="2545" height="1262" alt="image" src="https://github.com/user-attachments/assets/fbc80e25-0c2a-407e-b796-0c07f1f9dd25" />
+<img width="2545" height="1269" alt="image" src="https://github.com/user-attachments/assets/c9192d8d-7a31-46da-bee5-f0850ff52acc" />
+Foi criado o container para armazenar a lista de clientes da agência de viagens
+<img width="2548" height="1249" alt="image" src="https://github.com/user-attachments/assets/19be3b57-a069-48cd-881b-933c727fbc69" />
+Foi adicionada a lista de clientes dentro do container purcharselist
+<img width="2558" height="1265" alt="image" src="https://github.com/user-attachments/assets/bc7d8a18-3634-4690-a5ff-22339703a741" />
+
+## 4- Criação do Agente no Foundry 
 
 ## 4- Validação e demonstração
 
