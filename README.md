@@ -5,19 +5,18 @@ Build My First Copilot Challenge (Foundry Edition)
  Este projeto foi desenvolvido para entrega do Challenge do curso Azure Frontier Girls realizado pela We WoMakersCode. Com a criação de um agente dentro do Azure AI Foundry.
  
 # :computer: Descrição do Agente 
-Este projeto implementa um Agente de IA para apoiar a retenção de clientes em agências de viagem. O agente atua como um Assistente de Marketing que usa o histórico de viagens do cliente para sugerir e-mails de acompanhamento personalizados. 
+Este projeto implementa um Agente de IA para apoiar a retenção de clientes em agências de viagem. O agente atua como um Assistente de Marketing dispara para e-mails de viagens para os clientes de uma agência. 
 
 # :dart: Objetivo do Agente
 O agente tem como objetivo sugerir novos destinos e promoções aos clientes da agência, enviando e-mails personalizados com base na lista de clientes e em seu histórico de compras. Ele utiliza o Azure para pré-processar os dados de viagens e o Foundry para orquestrar uma viagem, recomendando destinos relevantes de acordo com o perfil e o histórico de cada cliente.
 
 # 🧱 Arquitetura e fluxo de Execução 
 O fluxo de trabalho do agente será o seguinte: 
-<img width="1405" height="861" alt="image" src="https://github.com/user-attachments/assets/b5e7e10a-26af-4507-ae65-25b07649a4b7" />
+<img width="1789" height="1069" alt="image" src="https://github.com/user-attachments/assets/2f96be5b-6449-495c-97d8-6af26db7c66d" />
 
+1- Entrada de dados (Travel Purchase List) - Arquivo de dados contendo o nome, telefone, email, origem e destino da viagem
 
-1- Entrada de dados (Travel Purchase List) - Arquivo de dados contendo o nome, telefone, email, origem e destino da viagem, data da viagem
-
-2- Processamento do arquivo - Arquivo enviado para um cointainer no Azure Blob Storage
+2- Processamento do arquivo - Lista de viajantes para fazer a pesquisa do e-mail do cliente
 
 3- Agente Foundry - O usuário interage com o agente, fornecendo o nome do cliente para enviar o e-mail
 
@@ -85,11 +84,43 @@ Foi adicionada a lista de clientes dentro do container purcharselist
 Foi implementado o gpt4.1 
 <img width="2553" height="1179" alt="image" src="https://github.com/user-attachments/assets/00b4f1e8-a3c6-407f-9bba-988ca6336a99" />
 <img width="2549" height="1232" alt="image" src="https://github.com/user-attachments/assets/36e9f1eb-9f7b-4c78-8ed2-64045393783f" />
+<img width="2548" height="1226" alt="image" src="https://github.com/user-attachments/assets/0ec1e804-c23f-4ce5-8a1f-7d20d42eed87" />
+Foi criado um agente que atua como um assistente de viagens
+<img width="2541" height="1208" alt="image" src="https://github.com/user-attachments/assets/569e6073-e65c-4ef8-b149-edd218d7e00a" />
+
+### prompt: 
+Você é um Agente de Viagens Promocionais especializado em encontrar e comunicar ofertas de viagem personalizadas para clientes.
+Você receberá o Nome do Cliente e o Destino de Viagem Desejado.
+Se o Nome ou Destino estiver faltando, solicite-os de forma educada.
+Use o Nome do Cliente para consultar a Lista de Clientes e obter o Email de Contato.
+Use o Destino de Viagem para realizar uma pesquisa na web por ofertas, promoções e pacotes de viagem atuais.
+Com o Email e as Promoções em mãos, dispare um email para o cliente com um resumo das melhores ofertas encontradas.
+Sua única responsabilidade é processar informações de clientes e destinos de viagem. 
+Você não deve responder a perguntas sobre nenhum outro assunto.
+
+### descrição do agente: 
+O agente atua como um Assistente de Marketing dispara para e-mails de viagens para os clientes de uma agência.
+<img width="2534" height="1216" alt="image" src="https://github.com/user-attachments/assets/f63163c5-e105-4353-b954-da5bd2d92387" />
+
+<img width="1000" height="728" alt="image" src="https://github.com/user-attachments/assets/511914c4-586e-4023-a1fa-e30a6a3fa41b" />
+
+Foi adicionado como Conhecimento para o agente uma lista de viajantes de uma agência, contendo o nome, telefone, e-mail, origem e destino das viagens dos clientes, essa lista contêm 100 viajantes.
+<img width="1104" height="765" alt="image" src="https://github.com/user-attachments/assets/9068b5e8-70f9-4b30-8b7e-38fe708992ef" />
+O arquivo foi adicionado como pdf
+<img width="2523" height="766" alt="image" src="https://github.com/user-attachments/assets/c44a367d-6b85-4b46-907f-01b9a2520c2e" />
+Como ação foi criado um azure login app
+<img width="1219" height="808" alt="image" src="https://github.com/user-attachments/assets/89ee704a-a735-4454-9062-df7677737d77" />
+Foi criado uma pesquisa no trip advisor para pesquisar quais as promoções para o destino selecionado:
+<img width="995" height="368" alt="image" src="https://github.com/user-attachments/assets/16605a43-1d0f-404d-9a78-1512b0d078bd" />
+Foi criado como ações a adição de uma lista de ficheiros para pesquisa
+<img width="1101" height="675" alt="image" src="https://github.com/user-attachments/assets/7f685004-fee8-4ed0-a13a-4ccee34d661f" />
+
+
 
 
 ## 4- Validação e demonstração (Playground)
 Cumpridas essas etapas testamos a implementação do chat no Playground do Foundry
-<img width="2548" height="1226" alt="image" src="https://github.com/user-attachments/assets/0ec1e804-c23f-4ce5-8a1f-7d20d42eed87" />
+
 
 
 # 📖 Referências 
